@@ -41,7 +41,7 @@ class Model:
         if self.G.number_of_edges() == 0:
             return None, None
 
-        pesi = [attr["weight"] for attr in self.G.edges(data = True)]
+        pesi = [attr["weight"] for _, _, attr in self.G.edges(data = True)]
         return min(pesi), max(pesi)
 
     def count_edges_by_threshold(self, soglia):
@@ -54,14 +54,14 @@ class Model:
         minori = 0
         maggiori = 0
 
-        for attr in self.G.edges(data = True):
+        for _, _, attr in self.G.edges(data = True):
             if attr["weight"] < soglia:
                 minori += 1
 
             elif attr["weight"] > soglia:
                 maggiori += 1
 
-            return minori, maggiori
+        return minori, maggiori
 
     """Implementare la parte di ricerca del cammino minimo"""
     def get_shortest_path(self, soglia):
