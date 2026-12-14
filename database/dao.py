@@ -6,7 +6,7 @@ class DAO:
     Implementare tutte le funzioni necessarie a interrogare il database.
     """
     @staticmethod
-    def get_all_magazzini():
+    def get_all_magazzini():  #prende magazzini
         cnx = DBConnect.get_connection()
         if cnx is None:
             return None
@@ -30,7 +30,7 @@ class DAO:
         return result
 
     @staticmethod
-    def get_rotte_by_anno(year):
+    def get_rotte_by_anno(year):  #prende rotte per anno
         cnx = DBConnect.get_connection()
         if cnx is None:
             return None

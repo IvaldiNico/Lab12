@@ -59,7 +59,7 @@ class Controller:
         self._view.page.update()
 
     """Implementare la parte di ricerca del cammino minimo"""
-    def handle_cammino_minimo(self, e):
+    def handle_cammino_minimo(self, e):  #funzione per troare cammmino minimo
         if getattr(self._model, "G", None) is None:
             return
 

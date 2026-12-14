@@ -76,7 +76,7 @@ class Model:
 
         return cammino_nx
 
-    def shortest_path_nx(self, sub_g):
+    def shortest_path_nx(self, sub_g):  #1 metodo
         best_path = []
         best_cost = float("inf")
 
@@ -89,7 +89,7 @@ class Model:
 
         return best_path
 
-    def shortest_path_rec(self, sub_g: nx.Graph):
+    def shortest_path_rec(self, sub_g: nx.Graph):  #2 metodo
         best_path = []
         best_cost = float("inf")
 

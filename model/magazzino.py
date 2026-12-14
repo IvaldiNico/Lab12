@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 
 @dataclass
-class Magazzino:
+class Magazzino:  #class magazzino
     id: int
     nome: str
     citta: str
